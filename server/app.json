@@ -1,0 +1,22 @@
+
+{
+  "expo": {
+    "name": "Biteora",
+    "slug": "biteora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "biteora",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.biteora.app"
+    }
+  }
+}
